@@ -183,11 +183,13 @@ Step 4: Build Dashboard
 ## Files
 
 ```
-├── Sales___Customer_Dashboards.twbx   # Packaged Tableau workbook (includes data)
-├── Customers.csv                       # Customer master data
-├── Products.csv                        # Product catalog
-├── Orders.csv                          # Transaction fact table
-├── Location.csv                        # Geographic dimension
+├── Sales & Customer Dashboards.twbx   # Packaged Tableau workbook (includes data)
+├── datasets/
+│   ├── Customers.csv                   # Customer master data
+│   ├── Products.csv                    # Product catalog
+│   ├── Orders.csv                      # Transaction fact table
+│   └── Location.csv                    # Geographic dimension
+├── LICENSE
 └── README.md                           # This file
 ```
 
@@ -195,7 +197,7 @@ Step 4: Build Dashboard
 
 ## How to Open
 
-1. Download `Sales___Customer_Dashboards.twbx`
+1. Download [`Sales & Customer Dashboards.twbx`](Sales%20%26%20Customer%20Dashboards.twbx)
 2. Open with Tableau Desktop (version 2021.1+) or Tableau Public (free)
 3. The workbook is self-contained — all data is packaged inside the `.twbx` file
 4. Navigate between dashboards using the buttons in the top-right header
@@ -212,4 +214,4 @@ Step 4: Build Dashboard
 
 **Piyush Panthi**  
 B.Tech AI Engineering | MITS Gwalior  
-[LinkedIn](#) | [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/piyushpanthi) | [GitHub](https://github.com/PiyushPanthi07)
